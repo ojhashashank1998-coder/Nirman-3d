@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nirman 3D — Create • Build • Innovate | Custom 3D Printing Studio</title>
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Caveat & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            hand: ['Caveat', 'cursive'],
+          },
+          colors: {
+            paper: '#f7f6f2',
+            ink: '#1c1917',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Warm off-white dot-grid paper background */
+    .dot-bg {
+      background-color: #f7f6f2;
+      background-image: radial-gradient(#d6d3cd 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+    /* Semi-transparent masking tape strip */
+    .tape {
+      position: absolute;
+      width: 68px;
+      height: 22px;
+      background: rgba(250, 232, 160, 0.72);
+      border: 1px solid rgba(217, 195, 115, 0.35);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+      backdrop-filter: blur(2px);
+      z-index: 20;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body class="dot-bg text-ink font-sans antialiased pb-28 overflow-x-hidden">
+
+  <!-- 1. Sticky Floating Top Pill Navigation -->
+  <header class="sticky top-4 z-40 px-4 max-w-6xl mx-auto flex items-center justify-between">
+    <a href="#top" class="inline-flex items-center gap-2.5 bg-white/95 backdrop-blur border border-stone-200/80 shadow-sm px-3.5 py-2 rounded-full">
+      <span class="w-6 h-6 rounded-full bg-stone-900 text-white text-[10px] font-extrabold flex items-center justify-center">N3</span>
+      <span class="text-sm font-bold tracking-tight">Nirman 3D</span>
+      <span class="text-xs text-stone-400">✦ 2026</span>
+    </a>
+
+    <a href="#work"
+       class="inline-flex items-center gap-2 bg-stone-900 hover:bg-stone-800 text-white text-sm font-semibold px-5 py-2.5 rounded-full shadow-md transition">
+      Open Catalog ↗
+    </a>
+  </header>
+
+  <main id="top" class="max-w-5xl mx-auto px-4 sm:px-6 pt-12 space-y-24">
+
+    <!-- 2. Hero Section -->
+    <section class="relative text-center max-w-3xl mx-auto pt-8 pb-6">
+      <!-- Floating Yellow Sticky Note Left -->
+      <div class="hidden md:block absolute -left-24 top-8 -rotate-6 bg-[#fef08a] text-stone-800 px-5 py-3 shadow-md rounded-sm font-hand text-xl leading-tight">
+        precision before pretty
+        <span class="tape -top-2.5 left-1/2 -translate-x-1/2 rotate-2"></span>
+      </div>
+
+      <!-- Floating Pink Sticky Note Right -->
+      <div class="hidden md:block absolute -right-24 top-12 rotate-6 bg-[#fbcfe8] text-stone-800 px-5 py-3 shadow-md rounded-sm font-hand text-xl leading-tight">
+        code: LAUNCH10<br><span class="text-base">10% off first order</span>
+        <span class="tape -top-2.5 left-1/2 -translate-x-1/2 -rotate-3"></span>
+      </div>
+
+      <!-- Mini Cursor Badges -->
+      <span class="hidden sm:inline-flex items-center gap-1 bg-indigo-500 text-white text-xs font-semibold px-2.5 py-1 rounded-full shadow-sm absolute left-4 bottom-24">
+        ▲ PLA+
+      </span>
+      <span class="hidden sm:inline-flex items-center gap-1 bg-emerald-600 text-white text-xs font-semibold px-2.5 py-1 rounded-full shadow-sm absolute right-4 bottom-20">
+        ▲ Bambu Lab
+      </span>
+
+      <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight leading-[1.08] text-stone-900">
+        We design in Blender,<br />
+        <span class="font-hand text-5xl sm:text-7xl text-sky-600 font-bold tracking-normal">print in layers.</span>
+      </h1>
+
+      <p class="mt-5 text-base sm:text-lg text-stone-600 max-w-xl mx-auto leading-relaxed">
+        Custom multi-color <strong>UPI QR standees</strong>, embedded-magnet keychains, desk organizers, and miniatures—crafted to order in Pratapgarh and shipped across India.
+      </p>
+
+      <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
+        <a href="#work"
+           class="px-6 py-3 rounded-full bg-stone-900 hover:bg-stone-800 text-white text-sm font-bold shadow-sm transition">
+          Explore Catalog
+        </a>
+        <a href="#order"
+           class="px-6 py-3 rounded-full bg-white hover:bg-stone-100 border border-stone-300 text-stone-900 text-sm font-bold shadow-sm transition">
+          Message on WhatsApp
+        </a>
+      </div>
+    </section>
+
+    <!-- 3. Bento Desk-Board Widgets Row -->
+    <section class="grid grid-cols-1 md:grid-cols-12 gap-5 items-stretch">
+      <!-- Studio Hours Card -->
+      <div class="md:col-span-3 bg-white border border-stone-200 rounded-3xl p-5 shadow-sm flex flex-col justify-between space-y-4">
+        <p class="text-xs font-semibold text-stone-400 uppercase tracking-wider">Studio Hours</p>
+        <div class="space-y-4">
+          <div class="flex items-center justify-between">
+            <div>
+              <p class="text-lg font-extrabold leading-none">10:00</p>
+              <p class="text-[11px] text-stone-400">design &amp; slicing</p>
+            </div>
+            <span class="w-9 h-5 bg-emerald-500 rounded-full flex items-center justify-end p-0.5"><span class="w-4 h-4 bg-white rounded-full"></span></span>
+          </div>
+          <div class="flex items-center justify-between">
+            <div>
+              <p class="text-lg font-extrabold leading-none">15:00</p>
+              <p class="text-[11px] text-stone-400">printing &amp; QC</p>
+            </div>
+            <span class="w-9 h-5 bg-emerald-500 rounded-full flex items-center justify-end p-0.5"><span class="w-4 h-4 bg-white rounded-full"></span></span>
+          </div>
+          <div class="flex items-center justify-between">
+            <div>
+              <p class="text-lg font-extrabold leading-none">22:00</p>
+              <p class="text-[11px] text-stone-400">orders closed</p>
+            </div>
+            <span class="w-9 h-5 bg-stone-200 rounded-full flex items-center justify-start p-0.5"><span class="w-4 h-4 bg-white rounded-full shadow-sm"></span></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- WhatsApp Note Customer Review Card -->
+      <div class="md:col-span-3 bg-white border border-stone-200 rounded-3xl p-5 shadow-sm flex flex-col justify-between space-y-4">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold text-emerald-600 flex items-center gap-1.5">● WhatsApp Note</span>
+          <span class="text-[10px] text-stone-400">now</span>
+        </div>
+        <div class="space-y-1.5">
+          <p class="text-sm font-bold text-stone-900">Shop Owner, Pratapgarh</p>
+          <p class="text-xs text-stone-600 leading-relaxed">
+            “Nirman 3D printed our custom dual-color UPI QR standee with our logo. Super clean finish and scans instantly every single time!”
+          </p>
+        </div>
+        <p class="text-[11px] font-semibold text-stone-400">Verified local order</p>
+      </div>
+
+      <!-- Dark Order Progress Card -->
+      <div class="md:col-span-4 bg-stone-900 text-white rounded-3xl p-5 shadow-md flex flex-col justify-between space-y-5">
+        <div class="flex items-center justify-between">
+          <span class="text-xs text-stone-400 font-medium">Custom Order Flow</span>
+          <span class="text-[11px] bg-stone-800 px-2.5 py-0.5 rounded-full text-amber-300 font-semibold">LAUNCH10</span>
+        </div>
+        <h3 class="text-lg font-bold leading-snug">Your idea is taking shape layer by layer</h3>
+        <div class="space-y-2">
+          <div class="flex items-center justify-between text-[11px] text-stone-400">
+            <span class="text-white font-semibold">Share</span>
+            <span class="text-sky-400 font-semibold">3D Print</span>
+            <span>Dispatch</span>
+          </div>
+          <div class="w-full h-1.5 bg-stone-700 rounded-full overflow-hidden">
+            <div class="w-2/3 h-full bg-gradient-to-r from-sky-400 to-emerald-400 rounded-full"></div>
+          </div>
+        </div>
+        <div class="flex items-center justify-between pt-1">
+          <span class="text-[11px] bg-sky-600 text-white px-2.5 py-1 rounded-full font-semibold">Pan-India Shipping</span>
+          <span class="text-[11px] text-stone-400">Bambu Lab A1 Mini</span>
+        </div>
+      </div>
+
+      <!-- Service Tag Card + Green Sticky Note -->
+      <div class="md:col-span-2 flex flex-col justify-between gap-4">
+        <div class="bg-white border border-stone-200 rounded-3xl p-4 shadow-sm space-y-2.5 text-xs font-semibold text-stone-700">
+          <p class="flex items-center gap-2"><span class="text-amber-500">●</span> QR Standees</p>
+          <p class="flex items-center gap-2"><span class="text-emerald-500">●</span> Magnet Keychains</p>
+          <p class="flex items-center gap-2"><span class="text-sky-500">●</span> Miniatures</p>
+        </div>
+        <div class="relative bg-[#bbf7d0] text-stone-800 p-4 rounded-sm shadow-sm rotate-2 font-hand text-lg text-center">
+          ship it fresh!
+          <span class="tape -top-2.5 left-1/2 -translate-x-1/2 -rotate-3 w-12 h-4"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Featured Prints 2-Column Grid (Taped Showcase Cards) -->
+    <section id="work" class="space-y-8">
+      <div class="text-center space-y-1">
+        <p class="font-hand text-2xl text-sky-600">taped up from the print bed</p>
+        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Featured Prints</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-10">
+        <!-- Card 1: UPI QR Standees -->
+        <article class="relative bg-white border border-stone-200 rounded-2xl p-4 shadow-md hover:-translate-y-1 transition">
+          <span class="tape -top-3 -left-3 -rotate-45"></span>
+          <span class="tape -top-3 -right-3 rotate-45"></span>
+          <div class="h-56 rounded-xl bg-gradient-to-br from-stone-900 to-stone-700 flex flex-col items-center justify-center text-white p-6 text-center">
+            <span class="text-4xl mb-2">📱</span>
+            <p class="font-extrabold text-2xl tracking-tight">UPI QR Standees</p>
+            <p class="text-xs text-stone-300 mt-1">Custom shop name, logo &amp; dual-color finish</p>
+          </div>
+          <div class="pt-4 flex items-center justify-between gap-2">
+            <div>
+              <h3 class="font-bold text-stone-900">Business QR Displays</h3>
+              <p class="text-xs text-stone-500">Multi-color durable PLA standees for counters</p>
+            </div>
+            <a href="#order"
+               class="text-xs font-bold bg-stone-900 text-white px-3.5 py-2 rounded-full hover:bg-stone-800 transition shrink-0">
+              Catalog ↗
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 2: Magnet Keychains -->
+        <article class="relative bg-white border border-stone-200 rounded-2xl p-4 shadow-md hover:-translate-y-1 transition">
+          <span class="tape -top-3 -left-3 -rotate-45"></span>
+          <span class="tape -top-3 -right-3 rotate-45"></span>
+          <div class="h-56 rounded-xl bg-gradient-to-br from-rose-700 to-amber-500 flex flex-col items-center justify-center text-white p-6 text-center">
+            <span class="text-4xl mb-2">🧲</span>
+            <p class="font-extrabold text-2xl tracking-tight">Magnet Keychains</p>
+            <p class="text-xs text-rose-100 mt-1">Hidden embedded magnets &amp; custom names</p>
+          </div>
+          <div class="pt-4 flex items-center justify-between gap-2">
+            <div>
+              <h3 class="font-bold text-stone-900">Custom Keychains &amp; Tags</h3>
+              <p class="text-xs text-stone-500">Personalized gifts &amp; branded bulk merch</p>
+            </div>
+            <a href="#order"
+               class="text-xs font-bold bg-stone-900 text-white px-3.5 py-2 rounded-full hover:bg-stone-800 transition shrink-0">
+              Catalog ↗
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 3: Desk Organizers -->
+        <article class="relative bg-white border border-stone-200 rounded-2xl p-4 shadow-md hover:-translate-y-1 transition">
+          <span class="tape -top-3 -left-3 -rotate-45"></span>
+          <span class="tape -top-3 -right-3 rotate-45"></span>
+          <div class="h-56 rounded-xl bg-gradient-to-br from-sky-700 to-cyan-500 flex flex-col items-center justify-center text-white p-6 text-center">
+            <span class="text-4xl mb-2">🖥️</span>
+            <p class="font-extrabold text-2xl tracking-tight">Desk Organizers</p>
+            <p class="text-xs text-sky-100 mt-1">Phone stands, cable clips &amp; holders</p>
+          </div>
+          <div class="pt-4 flex items-center justify-between gap-2">
+            <div>
+              <h3 class="font-bold text-stone-900">Workspace Accessories</h3>
+              <p class="text-xs text-stone-500">Clean, functional setups made to order</p>
+            </div>
+            <a href="#order"
+               class="text-xs font-bold bg-stone-900 text-white px-3.5 py-2 rounded-full hover:bg-stone-800 transition shrink-0">
+              Catalog ↗
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 4: Miniatures & Toys -->
+        <article class="relative bg-white border border-stone-200 rounded-2xl p-4 shadow-md hover:-translate-y-1 transition">
+          <span class="tape -top-3 -left-3 -rotate-45"></span>
+          <span class="tape -top-3 -right-3 rotate-45"></span>
+          <div class="h-56 rounded-xl bg-gradient-to-br from-emerald-800 to-teal-500 flex flex-col items-center justify-center text-white p-6 text-center">
+            <span class="text-4xl mb-2">⚔️</span>
+            <p class="font-extrabold text-2xl tracking-tight">Miniatures &amp; Toys</p>
+            <p class="text-xs text-emerald-100 mt-1">Articulated models &amp; custom figures</p>
+          </div>
+          <div class="pt-4 flex items-center justify-between gap-2">
+            <div>
+              <h3 class="font-bold text-stone-900">Collectibles &amp; Art</h3>
+              <p class="text-xs text-stone-500">Detailed prints &amp; hand-painted finishes</p>
+            </div>
+            <a href="#order"
+               class="text-xs font-bold bg-stone-900 text-white px-3.5 py-2 rounded-full hover:bg-stone-800 transition shrink-0">
+              Catalog ↗
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. About Nirman 3D Section -->
+    <section id="about" class="space-y-8">
+      <div class="text-center space-y-1">
+        <p class="font-hand text-2xl text-sky-600">the maker behind the printer</p>
+        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">About Nirman 3D</h2>
+      </div>
+
+      <div class="grid md:grid-cols-12 gap-6 items-center">
+        <!-- Tilted Polaroid Card -->
+        <div class="md:col-span-4">
+          <div class="relative bg-white p-3 pb-10 rounded-xl border border-stone-200 shadow-md -rotate-2 max-w-xs mx-auto">
+            <span class="tape -top-2.5 left-1/2 -translate-x-1/2 rotate-3"></span>
+            <div class="h-60 rounded-lg bg-stone-900 text-white flex flex-col items-center justify-center p-4 text-center">
+              <span class="text-5xl font-extrabold tracking-tighter text-amber-400">N3D</span>
+              <span class="text-xs tracking-[0.2em] uppercase mt-2 text-stone-300">Create • Build • Innovate</span>
+            </div>
+            <p class="font-hand text-xl text-center text-stone-600 mt-3">Pratapgarh, UP</p>
+          </div>
+        </div>
+
+        <!-- Story Box -->
+        <div class="md:col-span-5 bg-white border border-stone-200 rounded-3xl p-7 shadow-sm space-y-3">
+          <h3 class="text-2xl font-extrabold text-stone-900">Hi, we're Nirman 3D 👋</h3>
+          <p class="text-sm text-stone-600 leading-relaxed">
+            Run by <strong>Shashank Ojha</strong>, Nirman 3D started with a single <strong>Bambu Lab A1 Mini</strong> printer and a passion for turning digital ideas into real, useful objects.
+          </p>
+          <p class="text-sm text-stone-600 leading-relaxed">
+            Whether you need custom UPI QR standees for your shop, bulk personalized keychains, or a one-of-a-kind miniature, every print is carefully sliced, checked, and packed before dispatch.
+          </p>
+        </div>
+
+        <!-- Quick Facts Pills -->
+        <div class="md:col-span-3 space-y-3 text-sm">
+          <div class="bg-white border border-stone-200 rounded-2xl p-4 shadow-sm flex items-center justify-between">
+            <span class="text-stone-500">Based in</span>
+            <span class="font-bold">Pratapgarh</span>
+          </div>
+          <div class="bg-white border border-stone-200 rounded-2xl p-4 shadow-sm flex items-center justify-between">
+            <span class="text-stone-500">Printer</span>
+            <span class="font-bold">A1 Mini</span>
+          </div>
+          <div class="bg-white border border-stone-200 rounded-2xl p-4 shadow-sm flex items-center justify-between">
+            <span class="text-stone-500">Material</span>
+            <span class="font-bold">PLA / PLA+</span>
+          </div>
+          <div class="bg-white border border-stone-200 rounded-2xl p-4 shadow-sm flex items-center justify-between">
+            <span class="text-stone-500">Offer</span>
+            <span class="font-bold text-rose-600">LAUNCH10</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Services 4-Column Pastel Sticky-Note Cards -->
+    <section id="services" class="space-y-8">
+      <div class="text-center space-y-1">
+        <p class="font-hand text-2xl text-sky-600">pick a note, any note</p>
+        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Services</h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="bg-[#fef08a] p-6 rounded-sm shadow-md -rotate-1 hover:rotate-0 transition flex flex-col justify-between min-h-[190px]">
+          <div>
+            <h3 class="font-extrabold text-lg text-stone-900">UPI QR Standees</h3>
+            <p class="text-xs text-stone-700 mt-2 leading-relaxed">Custom shop name, logo, and PhonePe / GPay / Paytm scanner standees.</p>
+          </div>
+          <p class="font-hand text-xl text-stone-800 mt-4">Multi-color finish</p>
+        </div>
+
+        <div class="bg-[#bae6fd] p-6 rounded-sm shadow-md rotate-1 hover:rotate-0 transition flex flex-col justify-between min-h-[190px]">
+          <div>
+            <h3 class="font-extrabold text-lg text-stone-900">Magnet Keychains</h3>
+            <p class="text-xs text-stone-700 mt-2 leading-relaxed">Custom names, business logos, and hidden embedded-magnet builds.</p>
+          </div>
+          <p class="font-hand text-xl text-stone-800 mt-4">Bulk orders open</p>
+        </div>
+
+        <div class="bg-[#fbcfe8] p-6 rounded-sm shadow-md -rotate-1 hover:rotate-0 transition flex flex-col justify-between min-h-[190px]">
+          <div>
+            <h3 class="font-extrabold text-lg text-stone-900">Custom 3D Prints</h3>
+            <p class="text-xs text-stone-700 mt-2 leading-relaxed">Send your STL file or idea—we slice, print, and ship it safely to you.</p>
+          </div>
+          <p class="font-hand text-xl text-stone-800 mt-4">Made to order</p>
+        </div>
+
+        <div class="bg-[#bbf7d0] p-6 rounded-sm shadow-md rotate-1 hover:rotate-0 transition flex flex-col justify-between min-h-[190px]">
+          <div>
+            <h3 class="font-extrabold text-lg text-stone-900">Miniatures &amp; Gifts</h3>
+            <p class="text-xs text-stone-700 mt-2 leading-relaxed">Articulated models, desk organizers, and personalized collectibles.</p>
+          </div>
+          <p class="font-hand text-xl text-stone-800 mt-4">10% off: LAUNCH10</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Footer / Contact Box -->
+    <footer id="order" class="bg-white border border-stone-200 rounded-3xl p-8 text-center shadow-sm space-y-5">
+      <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Ready to print your idea?</h2>
+      <p class="text-sm text-stone-600 max-w-md mx-auto">
+        Browse our live WhatsApp catalog or message us directly for custom quotes. Don't forget code <strong>LAUNCH10</strong>!
+      </p>
+      <div class="flex flex-wrap justify-center gap-3">
+        <a href="#work"
+           class="px-5 py-2.5 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-bold transition">
+          Open WhatsApp Catalog
+        </a>
+        <a href="mailto:nirmaan3dp@gmail.com?subject=Custom%203D%20Order%20-%20Nirman%203D"
+           class="px-5 py-2.5 rounded-full bg-stone-900 hover:bg-stone-800 text-white text-sm font-bold transition">
+          nirmaan3dp@gmail.com
+        </a>
+      </div>
+      <div class="flex flex-wrap justify-center gap-5 text-xs font-semibold text-stone-500 pt-2">
+        <a href="https://www.instagram.com/nirmaan_3dp?fqnt=MWZlY2RqM2lmMTJuZQ==" target="_blank" rel="noopener noreferrer" class="hover:text-stone-900 underline underline-offset-4">Instagram</a>
+        <a href="https://www.facebook.com/share/19EesXbRBS/" target="_blank" rel="noopener noreferrer" class="hover:text-stone-900 underline underline-offset-4">Facebook</a>
+        <span class="text-stone-700 font-bold">WhatsApp: +91 92140 58099</span>
+      </div>
+      <p class="text-[11px] text-stone-400 pt-2">© 2026 Nirman 3D • Create • Build • Innovate • Pratapgarh, Uttar Pradesh</p>
+    </footer>
+
+  </main>
+
+  <!-- 8. Floating Bottom Dock -->
+  <nav aria-label="Quick contact dock" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 bg-white/95 backdrop-blur border border-stone-200 shadow-lg rounded-2xl p-2 flex items-center gap-2">
+    <a href="https://www.instagram.com/nirmaan_3dp?fqnt=MWZlY2RqM2lmMTJuZQ==" target="_blank" rel="noopener noreferrer" title="Instagram"
+       class="w-11 h-11 rounded-xl bg-gradient-to-br from-pink-500 to-rose-500 text-white flex items-center justify-center text-sm font-bold hover:scale-105 transition">
+      IG
+    </a>
+    <a href="#order" title="WhatsApp Catalog"
+       class="w-11 h-11 rounded-xl bg-emerald-500 text-white flex items-center justify-center text-sm font-bold hover:scale-105 transition">
+      WA
+    </a>
+    <a href="https://www.facebook.com/share/19EesXbRBS/" target="_blank" rel="noopener noreferrer" title="Facebook"
+       class="w-11 h-11 rounded-xl bg-sky-500 text-white flex items-center justify-center text-sm font-bold hover:scale-105 transition">
+      FB
+    </a>
+    <a href="mailto:nirmaan3dp@gmail.com" title="Email"
+       class="w-11 h-11 rounded-xl bg-stone-800 text-white flex items-center justify-center text-sm font-bold hover:scale-105 transition">
+      @
+    </a>
+  </nav>
+
+</body>
+</html>
